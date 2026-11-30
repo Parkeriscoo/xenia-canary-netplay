@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\parke\Downloads\xenia-canary-netplay_canary_experimental_XHTTP\third_party\snappy\snappy-c.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\parke\Downloads\xenia-canary-netplay_canary_experimental_XHTTP\third_party\snappy\snappy-sinksource.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\parke\Downloads\xenia-canary-netplay_canary_experimental_XHTTP\third_party\snappy\snappy-stubs-internal.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\parke\Downloads\xenia-canary-netplay_canary_experimental_XHTTP\third_party\snappy\snappy.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\parke\Downloads\xenia-canary-netplay_canary_experimental_XHTTP\third_party\snappy\snappy-internal.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\parke\Downloads\xenia-canary-netplay_canary_experimental_XHTTP\third_party\snappy\snappy-stubs-internal.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\parke\Downloads\xenia-canary-netplay_canary_experimental_XHTTP\third_party\snappy\config.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\parke\Downloads\xenia-canary-netplay_canary_experimental_XHTTP\third_party\snappy\snappy-c.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\parke\Downloads\xenia-canary-netplay_canary_experimental_XHTTP\third_party\snappy\snappy-sinksource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\parke\Downloads\xenia-canary-netplay_canary_experimental_XHTTP\third_party\snappy\snappy.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\parke\Downloads\xenia-canary-netplay_canary_experimental_XHTTP\third_party\snappy\snappy-stubs-public.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\parke\Downloads\xenia-canary-netplay_canary_experimental_XHTTP\third_party\snappy\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{76A457CA-A479-3838-B15C-4C6EB99E884F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{6F428877-130E-305A-9F48-1539FE76A0B4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\parke\Downloads\xenia-canary-netplay_canary_experimental_XHTTP\third_party\snappy\CMakeFiles\a7748084adb1fdfbc098e2031c1b3d69\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{9E9342CB-31E5-3E3C-9E0B-9F3652EA7C12}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
